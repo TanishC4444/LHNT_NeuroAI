@@ -2,6 +2,13 @@
 
 A fork containing two research areas: neurotechnology work in `Neurochat/` and vision-language-action experiments in `VLA/`.
 
+## Get the source
+
+```sh
+git clone --filter=blob:none https://github.com/TanishC4444/LHNT_NeuroAI.git
+cd LHNT_NeuroAI
+```
+
 ## Start here
 
 - [Neurochat onboarding](Neurochat/Onboarding/README.md)
