@@ -16,6 +16,16 @@ cd LHNT_NeuroAI
 
 The subprojects have different environments and data requirements; follow their setup documents rather than installing one combined environment.
 
-## Portfolio status
+## Navigation benchmark
 
-Source and onboarding materials were inspected. Training, hardware, datasets, and model evaluation were not run during cleanup. This is a research fork, not evidence that every included model or method was authored here. A portfolio case study still needs a specific contribution, reproducible configuration, and measured result attributable to that contribution.
+My portfolio entry point is [VLA Navigation Bench](https://github.com/TanishC4444/LHNT_NeuroAI/tree/vla-navigation-bench/VLA/NavigationBench), on the `vla-navigation-bench` branch. It packages recorded videos into prepared observations, model queries, symbolic actions, and inspectable evaluation reports.
+
+- [Browse 41 observations from three clips](https://github.com/TanishC4444/LHNT_NeuroAI/blob/vla-navigation-bench/VLA/NavigationBench/docs/frame-gallery.md).
+- [Read findings and evaluation limits](https://github.com/TanishC4444/LHNT_NeuroAI/blob/vla-navigation-bench/VLA/NavigationBench/docs/findings.md).
+- [Set up and run the pipeline](https://github.com/TanishC4444/LHNT_NeuroAI/blob/vla-navigation-bench/VLA/NavigationBench/docs/setup.md).
+
+Preparation and evaluation tooling are implemented; fresh hosted-model comparisons remain pending. The existing historical report is not an independent model comparison or a measurement of physical navigation success.
+
+## Attribution and scope
+
+This repository is a research fork with upstream and shared materials. The navigation benchmark above is the specific contribution to explore; the presence of another model or method in the workspace does not imply that I authored it. Follow each subproject's documentation for its environment, data, and experiment status.
