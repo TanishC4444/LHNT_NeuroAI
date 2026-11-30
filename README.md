@@ -29,3 +29,7 @@ Preparation and evaluation tooling are implemented; fresh hosted-model compariso
 ## Attribution and scope
 
 This repository is a research fork with upstream and shared materials. The navigation benchmark above is the specific contribution to explore; the presence of another model or method in the workspace does not imply that I authored it. Follow each subproject's documentation for its environment, data, and experiment status.
+
+---
+
+[Related projects and research — Tanish Chauhan](https://github.com/TanishC4444/TanishC4444/blob/main/WORK.md)
